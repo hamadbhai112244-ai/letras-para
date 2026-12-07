@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letras Personalizadas: Create Unique and Stylish Text Online</title>
+<meta name="description" content="Discover letras personalizadas: how to create unique, stylish text online for Instagram, TikTok, Facebook, WhatsApp and Pinterest.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f2230;--text:#38505e;--teal:#0e8f8a;--teal-d:#096b69;--magenta:#e0357f;--gold:#f6b93b;--bg:#f2f9f8;--card:#fff;--line:#d3e8e6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.75;font-size:17px;width:100%}
+h1,h2,h3{font-family:'Sora',sans-serif;color:var(--ink);line-height:1.2}
+a{color:var(--teal-d);font-weight:500}
+a:hover{color:var(--magenta)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 28px}
+.narrow{max-width:820px}
+
+header{position:sticky;top:0;z-index:50;background:rgba(15,34,48,.97);backdrop-filter:blur(8px);width:100%}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;height:68px;white-space:nowrap}
+.logo{font-family:'Sora',sans-serif;font-weight:800;font-size:1.2rem;color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--gold),var(--magenta) 55%,var(--teal));display:inline-block}
+.nav ul{display:flex;gap:26px;list-style:none}
+.nav ul a{color:#b9d3d1;text-decoration:none;font-size:.95rem}
+.nav ul a:hover{color:#fff}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;background:var(--magenta);color:#fff!important;text-decoration:none;font-weight:700;transition:background .2s,transform .2s}
+.btn:hover{background:#c22669;transform:translateY(-2px)}
+.nav .btn{padding:9px 20px;font-size:.92rem}
+.btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.4);margin-left:12px}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+
+.hero{background:linear-gradient(120deg,#0f2230 0%,#0b5d63 60%,#0e8f8a 100%);color:#dff1ef;padding:96px 0 110px;width:100%;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(2.2rem,5vw,3.6rem);font-weight:800;margin-bottom:22px}
+.hero p{font-size:1.15rem;max-width:560px;margin-bottom:34px;color:#cbe6e3}
+.demo{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:22px;padding:28px}
+.demo small{color:#a9d2ce;font-size:.85rem}
+.demo div{font-size:1.45rem;color:#fff;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.14);word-break:break-word}
+.demo div:last-child{border:0}
+
+.intro{background:#fff;padding:72px 0;border-bottom:1px solid var(--line)}
+.intro p{font-size:1.1rem;margin-bottom:20px}
+.intro p:first-child{font-size:1.28rem;color:var(--ink);font-weight:500}
+
+section.s{padding:76px 0}
+section.alt{background:#fff}
+h2{font-size:clamp(1.65rem,3.2vw,2.4rem);margin-bottom:22px;font-weight:700}
+h2::after{content:"";display:block;width:64px;height:5px;border-radius:5px;margin-top:14px;background:linear-gradient(90deg,var(--teal),var(--magenta))}
+.s p{margin-bottom:18px}
+.glass{background:linear-gradient(135deg,#e3f5f3,#fdeaf2);border-left:6px solid var(--teal);padding:24px 28px;border-radius:14px;margin:26px 0;color:var(--ink)}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:34px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px 26px;transition:transform .2s,box-shadow .2s;border-top:5px solid var(--teal)}
+.card:nth-child(3n+2){border-top-color:var(--magenta)}
+.card:nth-child(3n){border-top-color:var(--gold)}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(14,143,138,.15)}
+.card h3{font-size:1.2rem;margin-bottom:10px}
+.card p{margin:0;font-size:.98rem}
+.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:30px}
+.cols .card{border-top:0;border-left:5px solid var(--teal)}
+.cols .card:nth-child(even){border-left-color:var(--magenta)}
+
+.steps{list-style:none;counter-reset:st;margin:30px 0}
+.steps li{counter-increment:st;position:relative;padding:4px 0 26px 66px}
+.steps li::before{content:counter(st);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--teal);color:#fff;font-family:'Sora',sans-serif;font-weight:700;display:grid;place-items:center}
+.steps li::after{content:"";position:absolute;left:21px;top:48px;bottom:4px;width:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps b{display:block;color:var(--ink);font-family:'Sora',sans-serif}
+
+.tbl{overflow-x:auto;border-radius:16px;border:1px solid var(--line);margin:28px 0;background:var(--card)}
+table{width:100%;border-collapse:collapse;min-width:520px}
+th{background:var(--ink);color:#fff;text-align:left;padding:15px 20px;font-family:'Sora',sans-serif;font-size:.95rem}
+td{padding:14px 20px;border-top:1px solid var(--line)}
+tr:nth-child(even) td{background:#f6fbfa}
+td:first-child{font-weight:700;color:var(--ink)}
+
+.cta{background:linear-gradient(120deg,var(--teal-d),var(--teal) 55%,var(--magenta));color:#fff;text-align:center;padding:80px 0}
+.cta h2{color:#fff}
+.cta h2::after{margin:14px auto 0;background:#fff}
+.cta p{max-width:700px;margin:0 auto 18px;color:#effaf9}
+.cta .btn{background:#fff;color:var(--teal-d)!important;margin-top:12px}
+.cta .btn:hover{background:var(--gold)}
+
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden}
+summary{cursor:pointer;padding:19px 56px 19px 24px;font-family:'Sora',sans-serif;font-weight:600;color:var(--ink);list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--magenta);transition:transform .2s}
+details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+details[open] summary{background:#e9f6f5}
+details p{padding:6px 24px 22px;margin:0}
+
+footer{background:var(--ink);color:#a9c3c1;padding:60px 0 28px;width:100%}
+.f-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:28px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.12)}
+.f-top p{max-width:430px;margin-top:10px;font-size:.95rem}
+.social{display:flex;gap:12px}
+.social a{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.09);display:grid;place-items:center;transition:background .2s,transform .2s}
+.social a:hover{background:var(--magenta);transform:translateY(-3px)}
+.social svg{width:21px;height:21px;fill:#fff}
+.copy{text-align:center;padding-top:24px;font-size:.88rem}
+
+@media(max-width:960px){.grid{grid-template-columns:1fr 1fr}.hero-grid{grid-template-columns:1fr}.nav ul{display:none}}
+@media(max-width:640px){.grid,.cols{grid-template-columns:1fr}.hero{padding:64px 0 72px}.btn.ghost{margin:12px 0 0}body{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- HEADER (one line) -->
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><i></i>Letras Personalizadas</a>
+    <ul>
+      <li><a href="#what">What Are They</a></li>
+      <li><a href="#types">Types</a></li>
+      <li><a href="#how">How to Create</a></li>
+      <li><a href="#tips">Tips</a></li>
+      <li><a href="#faq">FAQs</a></li>
+    </ul>
+    <a class="btn" href="https://letrasparaig.com/">Try the Generator</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Letras Personalizadas: Create Unique and Stylish Text Online</h1>
+      <p>Turn ordinary words into attractive, creative and distinctive text styles that reflect your personality, ready to copy and paste in seconds.</p>
+      <a class="btn" href="#how">Learn How to Create</a><a class="btn ghost" href="#types">Explore Styles</a>
+    </div>
+    <div class="demo" aria-label="Example of stylish text">
+      <small>Same words, different personality</small>
+      <div>𝓛𝓮𝓽𝓻𝓪𝓼 𝓟𝓮𝓻𝓼𝓸𝓷𝓪𝓵𝓲𝔃𝓪𝓭𝓪𝓼</div>
+      <div>𝐋𝐞𝐭𝐫𝐚𝐬 𝐏𝐞𝐫𝐬𝐨𝐧𝐚𝐥𝐢𝐳𝐚𝐝𝐚𝐬</div>
+      <div>𝔏𝔢𝔱𝔯𝔞𝔰 ℘𝔢𝔯𝔰𝔬𝔫𝔞𝔩𝔦𝔷𝔞𝔡𝔞𝔰</div>
+      <div>🅻🅴🆃🆁🅰🆂</div>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO (first link in the middle) -->
+<section class="intro">
+  <div class="wrap narrow">
+    <p>In today’s digital world, personal expression has become an important part of online communication. Whether someone is creating a social media profile, designing a birthday message, preparing a creative invitation, or decorating digital content, the way text looks can make a significant difference.</p>
+    <p>This is where <a href="https://letrasparaig.com/">letras personalizadas</a> become useful. They allow people to transform ordinary words into attractive, creative, and distinctive text styles that reflect their personality.</p>
+    <p>Letras personalizadas are specially designed letters and text styles that help users make their words stand out. Instead of using standard fonts, people can explore decorative lettering, elegant typography, bold characters, cursive writing, and other creative designs. These styles are particularly popular on platforms such as Instagram, TikTok, Facebook, WhatsApp, and Pinterest.</p>
+    <p>The best part is that many online text generators make customization simple. Users can enter their words, select a preferred style, copy the converted text, and use it across different digital platforms. Whether you want something elegant, modern, playful, or professional, personalized lettering provides an easy way to make everyday text more interesting.</p>
+  </div>
+</section>
+
+<section class="s" id="what">
+  <div class="wrap narrow">
+    <h2>What Are Letras Personalizadas?</h2>
+    <p>Letras personalizadas are customized text characters created to give ordinary writing a unique appearance. They can include decorative symbols, stylish Unicode characters, artistic lettering, and different typographic designs. These letters help users communicate visually while maintaining the original meaning of their words.</p>
+    <p>Unlike traditional font software, many online lettering tools do not require users to install additional programs. They generate special characters that can often be copied and pasted into compatible applications, websites, and social media platforms.</p>
+    <div class="glass">For example, someone who wants to make their Instagram bio more attractive can use customized lettering to highlight their name, profession, or favorite quote. Similarly, a content creator can use decorative text in captions to create a recognizable visual identity.</div>
+    <p>Personalized letters are not limited to social media. They can also be useful for digital invitations, creative projects, presentations, online usernames, and personal branding.</p>
+  </div>
+</section>
+
+<section class="s alt">
+  <div class="wrap narrow">
+    <h2>Why Are Personalized Letters So Popular?</h2>
+    <p>The popularity of personalized lettering comes from the growing demand for individuality in digital communication. Millions of people use social media every day, and many want their profiles and posts to look different from ordinary content.</p>
+    <p>Standard text is easy to read, but it does not always capture attention. Creative lettering introduces visual variety and allows users to express different moods and styles. A cursive design may create an elegant impression, while bold lettering can make an important message more noticeable.</p>
+    <p>Another reason behind its popularity is convenience. Most online generators work directly through a browser, meaning users can customize their text without learning complicated graphic design techniques.</p>
+    <p>Personalized typography is also valuable for small businesses, influencers, bloggers, and digital creators who want to develop a consistent visual presentation.</p>
+  </div>
+</section>
+
+<section class="s" id="types">
+  <div class="wrap">
+    <h2>Different Types of Letras Personalizadas</h2>
+    <p style="max-width:820px">There are many lettering styles available online, and each one offers a different visual experience. Choosing the right style depends on the purpose of the text and the audience you want to reach.</p>
+    <div class="grid">
+      <article class="card"><h3>Cursive and Calligraphy Letters</h3><p>Cursive lettering creates a flowing, handwritten appearance. It is often used for romantic messages, personal names, invitations, and aesthetic social media bios. Calligraphy-inspired designs are especially suitable when users want an elegant and sophisticated look.</p></article>
+      <article class="card"><h3>Bold and Stylish Letters</h3><p>Bold characters make words appear stronger and more noticeable. They can be useful for highlighting usernames, important phrases, short announcements, and headings. Their appearance is simple but effective when used appropriately.</p></article>
+      <article class="card"><h3>Gothic and Decorative Fonts</h3><p>Gothic lettering features dramatic shapes and distinctive character designs. It is popular among people who enjoy alternative aesthetics, gaming identities, and creative usernames. Decorative variations can also give text a mysterious or vintage appearance.</p></article>
+      <article class="card"><h3>Cute and Aesthetic Letters</h3><p>Cute lettering often includes soft shapes, hearts, stars, and decorative symbols. These styles are commonly used in personal profiles, friendly messages, captions, and creative posts.</p></article>
+      <article class="card"><h3>Minimalist and Modern Typography</h3><p>Minimalist styles focus on simplicity and readability. They are suitable for professional profiles, business descriptions, and users who prefer clean visual designs without excessive decoration.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO CREATE (second link in the middle of the content) -->
+<section class="s alt" id="how">
+  <div class="wrap narrow">
+    <h2>How to Create Letras Personalizadas Online</h2>
+    <p>Creating personalized lettering is usually a straightforward process. Most online tools are designed for beginners and do not require technical knowledge or graphic design experience.</p>
+    <ol class="steps">
+      <li><b>Open a generator and type your text</b>Start by opening a reliable <!-- SECOND LINK: replace the href below with your second URL --><a href="https://YOUR-SECOND-LINK.com/">personalized text generator</a> in your browser. Enter the word, name, sentence, or phrase you want to customize in the text box. The tool may display several lettering variations automatically, allowing you to compare different designs.</li>
+      <li><b>Select and copy a style</b>Once the available styles appear, select the one that matches your preferred appearance. Some generators offer cursive, bold, italic, decorative, and symbol-based options. After selecting a suitable design, copy the generated text and paste it into your desired application.</li>
+      <li><b>Check before publishing</b>Before publishing, check how the letters appear on your chosen platform. Some special Unicode characters may display differently depending on the device, operating system, or application. Testing your text first can prevent unexpected formatting problems.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="s">
+  <div class="wrap narrow">
+    <h2>Best Uses of Personalized Letters on Social Media</h2>
+    <p>Social media is one of the most popular places to use customized typography. People often want their profiles to communicate their interests and personality before visitors explore their posts.</p>
+    <p><b>Instagram.</b> On Instagram, personalized letters can make profile names, bios, and captions more distinctive. A creator may use a decorative style for their display name while keeping the remaining information simple and readable.</p>
+    <p><b>TikTok and Facebook.</b> TikTok users can also experiment with customized text in profile descriptions and other supported text fields. Similarly, Facebook users may use decorative characters in posts, comments, and profile information where the platform supports them.</p>
+    <p><b>WhatsApp and Pinterest.</b> WhatsApp users frequently choose personalized lettering for status updates, group names, and messages. Pinterest creators can incorporate attractive typography into their graphic designs and visual content.</p>
+    <div class="glass">The key is to select lettering that complements the platform rather than making the entire profile difficult to read.</div>
+  </div>
+</section>
+
+<section class="s alt">
+  <div class="wrap narrow">
+    <h2>Comparing Different Personalized Lettering Styles</h2>
+    <p>Selecting a suitable text style becomes easier when you understand the purpose and appearance of different designs.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Lettering Style</th><th>Visual Appearance</th><th>Best Use</th></tr></thead>
+        <tbody>
+          <tr><td>Cursive</td><td>Flowing and elegant</td><td>Names and invitations</td></tr>
+          <tr><td>Bold</td><td>Strong and noticeable</td><td>Headlines and usernames</td></tr>
+          <tr><td>Gothic</td><td>Dramatic and artistic</td><td>Gaming profiles</td></tr>
+          <tr><td>Aesthetic</td><td>Creative and decorative</td><td>Social media bios</td></tr>
+          <tr><td>Minimalist</td><td>Simple and clean</td><td>Professional content</td></tr>
+          <tr><td>Cute</td><td>Friendly and playful</td><td>Personal messages</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Each style serves a different purpose. A professional profile may benefit from clean typography, while a personal social media account may look more attractive with cursive or decorative lettering.</p>
+  </div>
+</section>
+
+<section class="s">
+  <div class="wrap narrow">
+    <h2>Benefits of Using an Online Letras Personalizadas Generator</h2>
+    <p>Online lettering generators offer several advantages for people who want customized text without spending time learning professional design software.</p>
+    <p><b>Accessibility.</b> One major advantage is accessibility. Most browser-based tools work on smartphones, tablets, and desktop computers. Users can create different lettering styles whenever they need them, without installing complicated applications.</p>
+    <p><b>Variety.</b> Another benefit is the variety of available designs. Instead of choosing one standard font, users can explore multiple styles and select the option that best matches their content.</p>
+    <p><b>Speed.</b> These tools can also save time. Creating decorative text manually may require specialized software and additional formatting. A generator simplifies the process by producing ready-to-copy characters within seconds.</p>
+    <p><b>Brand identity.</b> For bloggers, influencers, and small businesses, customized lettering can also help create a recognizable visual identity. Consistent typography across social media profiles and promotional content can make a brand look more organized and memorable.</p>
+  </div>
+</section>
+
+<section class="s alt">
+  <div class="wrap">
+    <h2>Important Things to Consider Before Using Decorative Text</h2>
+    <p style="max-width:820px">Although personalized lettering makes digital content attractive, it is important to use it carefully.</p>
+    <div class="cols">
+      <article class="card"><h3>Device support</h3><p>Not every decorative character is supported by every device or application. Some unusual symbols may appear as empty boxes or question marks when a platform cannot recognize them.</p></article>
+      <article class="card"><h3>Accessibility</h3><p>Screen readers may interpret certain Unicode characters differently from ordinary letters, which can make heavily decorated text difficult for some users to understand.</p></article>
+      <article class="card"><h3>SEO</h3><p>Search engine optimization is also important for website owners. Decorative Unicode characters should not replace normal readable text in important headings, page titles, or primary website content. Search engines and accessibility tools generally work best with properly structured standard text.</p></article>
+      <article class="card"><h3>Use it for decoration</h3><p>For this reason, use customized lettering mainly for decorative purposes while keeping essential information clear and accessible.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="tips">
+  <div class="wrap narrow">
+    <h2>Tips for Choosing the Perfect Personalized Lettering</h2>
+    <p>The best lettering style is one that matches the message you want to communicate. Before selecting a design, consider whether your content is personal, professional, entertaining, or promotional.</p>
+    <p>For personal messages, cursive and aesthetic lettering can create a warm impression. For gaming usernames, bold and gothic styles may provide a stronger visual identity. Business profiles should generally prioritize simple and readable typography.</p>
+    <p>It is also helpful to avoid combining too many different styles in one sentence. Excessive decoration can make text confusing and reduce its overall appearance. A balanced design with a few carefully selected characters often looks more professional.</p>
+    <div class="glass">Always preview your customized text before sharing it. This simple step helps ensure that your lettering appears correctly across different devices and platforms.</div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Conclusion</h2>
+    <p>Letras personalizadas provide a simple and creative way to transform ordinary writing into attractive digital content. From elegant cursive letters and bold typography to gothic designs and cute aesthetic characters, there are countless possibilities for expressing individuality online.</p>
+    <p>Whether you want to improve your Instagram bio, create a memorable username, decorate a WhatsApp status, or develop a distinctive social media identity, personalized lettering offers an accessible solution. Online generators make the process even easier by allowing users to enter their text, explore different styles, and copy their favorite designs within seconds.</p>
+    <p>However, creativity should always be balanced with readability and accessibility. Choosing appropriate lettering, testing compatibility, and keeping important information in standard text can help create a better digital experience. With the right approach, personalized letters can make your online communication more expressive, attractive, and memorable.</p>
+    <a class="btn" href="https://letrasparaig.com/">Create Your Stylish Text</a>
+  </div>
+</section>
+
+<section class="s" id="faq">
+  <div class="wrap narrow">
+    <h2>Frequently Asked Questions (FAQs)</h2>
+    <details open><summary>1. What does letras personalizadas mean?</summary><p>Letras personalizadas means personalized or customized letters. It refers to decorative text styles and special characters used to make ordinary writing look unique and attractive.</p></details>
+    <details><summary>2. How can I create letras personalizadas for free?</summary><p>You can use a free online lettering generator. Enter your desired text, select a design, copy the customized result, and paste it into a compatible application.</p></details>
+    <details><summary>3. Can I use personalized letters on Instagram?</summary><p>Yes. You can use many Unicode-based lettering styles in Instagram bios, display names, and captions, provided the characters are supported by the platform.</p></details>
+    <details><summary>4. Do personalized letters work on WhatsApp?</summary><p>Many personalized Unicode characters work on WhatsApp messages, statuses, and other supported text fields. However, certain decorative symbols may not display correctly on every device.</p></details>
+    <details><summary>5. Are letras personalizadas available for mobile devices?</summary><p>Yes. Most online text generators work through mobile browsers, allowing Android and iPhone users to create and copy customized lettering without installing additional software.</p></details>
+    <details><summary>6. Can I use personalized lettering for business branding?</summary><p>Yes. Customized lettering can help businesses create distinctive social media names, promotional graphics, and creative brand elements. Important business information should remain clear and readable.</p></details>
+    <details><summary>7. Why do some special letters appear as empty boxes?</summary><p>This usually happens when a device, browser, or application does not support a particular Unicode character or does not have a suitable font available to display it.</p></details>
+    <details><summary>8. Are personalized letters good for SEO?</summary><p>They can be useful for decorative social media content, but website owners should use standard readable text for important headings, page titles, descriptions, and main website content.</p></details>
+    <details><summary>9. Can I copy and paste letras personalizadas anywhere?</summary><p>Many Unicode-based styles can be copied and pasted into compatible websites and applications. However, support varies, so testing the text before publishing is recommended.</p></details>
+    <details><summary>10. Do I need to download an application to create customized letters?</summary><p>No. Many online generators work directly in web browsers. You can create, copy, and use personalized lettering without downloading an additional application.</p></details>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <a class="logo" href="#top"><i></i>Letras Personalizadas</a>
+        <p>Unique and stylish text for Instagram, TikTok, Facebook, WhatsApp and Pinterest. Type, copy, paste and stand out.</p>
+      </div>
+      <div class="social" aria-label="Social links">
+        <!-- Replace # with your real profile URLs -->
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2A3.2 3.2 0 1112 8.8a3.2 3.2 0 010 6.4zM17.3 5.5a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4zM12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0z"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 10-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0024 12z"/></svg></a>
+        <a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.2 2.3h3.3l-7.2 8.3 8.5 11.2h-6.7l-5.2-6.8-6 6.8H1.6l7.7-8.8L1.2 2.3H8l4.7 6.2 5.5-6.2zm-1.2 17.5h1.8L7 4.1H5.1l11.9 15.7z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2C0 8.1 0 12 0 12s0 3.900.5 5.800a3 3 0 002.100 2.100c1.900.5 9.400.5 9.400.5s7.500 0 9.400-.5a3 3 0 002.100-2.100c.5-1.900.5-5.800.5-5.800s0-3.900-.5-5.800zM9.600 15.600V8.400l6.200 3.600-6.200 3.600z"/></svg></a>
+        <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24"><path d="M12 0a12 12 0 00-4.400 23.200c-.1-.9-.2-2.400 0-3.400l1.400-6s-.4-.7-.4-1.800c0-1.700 1-2.900 2.200-2.900 1 0 1.500.8 1.500 1.700 0 1-.7 2.600-1 4-.3 1.200.6 2.200 1.800 2.200 2.100 0 3.800-2.300 3.800-5.500 0-2.900-2.100-4.900-5-4.900-3.400 0-5.400 2.600-5.400 5.200 0 1 .4 2.100.9 2.700.1.100.1.200.1.400l-.3 1.400c0 .2-.2.300-.4.200-1.500-.7-2.400-2.900-2.400-4.600 0-3.800 2.700-7.200 7.900-7.200 4.100 0 7.300 2.900 7.300 6.800 0 4.100-2.600 7.400-6.200 7.400-1.200 0-2.400-.6-2.800-1.400l-.8 2.900c-.3 1-1 2.300-1.500 3.100A12 12 0 1012 0z"/></svg></a>
+      </div>
+    </div>
+    <p class="copy">© 2026 Letras Personalizadas. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
+
